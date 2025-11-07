@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arquitectura</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Versión 1: Tu código corregido -->
+    <section class="py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Artículo 1 -->
+                <article class="space-y-4">
+                    <div class="overflow-hidden rounded-lg shadow-lg">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Villa Pineda con piscina y pérgola" 
+                            class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300"
+                        >
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-700 text-lg leading-relaxed">
+                            Entra en Villa Pineda, una joya de la arquitectura en la Costa Azul firmada por Luigi Caccia Dominioni que vuelve a la vida gracias al trabajo refinado de Humbert & Poyet
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Artículo 2 -->
+                <article class="space-y-4">
+                    <div class="overflow-hidden rounded-lg shadow-lg">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Interior moderno de galería" 
+                            class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300"
+                        >
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-700 text-lg leading-relaxed">
+                            ¿Qué tienen en común San Sebastián y Madrid? Villa Magdalena, la galería de Cy Schnabel, descendiente de cineastas y artistas
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Versión 2: Con tus imágenes locales -->
+    <section class="py-12 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Artículo 1 -->
+                <article class="space-y-4">
+                    <div class="overflow-hidden rounded-lg shadow-lg">
+                        <img 
+                            src="/Imagenes/Suceso1.webp" 
+                            alt="Suceso1" 
+                            class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300"
+                        >
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-700 text-lg leading-relaxed">
+                            Entra en Villa Pineda, una joya de la arquitectura en la Costa Azul firmada por Luigi Caccia Dominioni que vuelve a la vida gracias al trabajo refinado de Humbert & Poyet
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Artículo 2 -->
+                <article class="space-y-4">
+                    <div class="overflow-hidden rounded-lg shadow-lg">
+                        <img 
+                            src="/Imagenes/Suceso2.webp" 
+                            alt="Suceso2" 
+                            class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300"
+                        >
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-700 text-lg leading-relaxed">
+                            ¿Qué tienen en común San Sebastián y Madrid? Villa Magdalena, la galería de Cy Schnabel, descendiente de cineastas y artistas
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Versión 3: Con efectos hover más avanzados -->
+    <section class="py-12 px-6 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Artículo 1 -->
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-lg shadow-lg mb-4">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Villa Pineda con piscina y pérgola" 
+                            class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500"
+                        >
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-700 text-lg leading-relaxed group-hover:text-gray-900 transition-colors duration-300">
+                            Entra en Villa Pineda, una joya de la arquitectura en la Costa Azul firmada por Luigi Caccia Dominioni que vuelve a la vida gracias al trabajo refinado de Humbert & Poyet
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Artículo 2 -->
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-lg shadow-lg mb-4">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Interior moderno de galería" 
+                            class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500"
+                        >
+                    </div>
+                    <div class="space-y-3">
+                        <p class="text-gray-700 text-lg leading-relaxed group-hover:text-gray-900 transition-colors duration-300">
+                            ¿Qué tienen en común San Sebastián y Madrid? Villa Magdalena, la galería de Cy Schnabel, descendiente de cineastas y artistas
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Versión 4: Con botones "Leer más" -->
+    <section class="py-12 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Artículo 1 -->
+                <article class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Villa Pineda con piscina y pérgola" 
+                            class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300"
+                        >
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <p class="text-gray-700 text-lg leading-relaxed">
+                            Entra en Villa Pineda, una joya de la arquitectura en la Costa Azul firmada por Luigi Caccia Dominioni que vuelve a la vida gracias al trabajo refinado de Humbert & Poyet
+                        </p>
+                        <button class="text-blue-600 hover:text-blue-800 font-medium transition-colors duration-200">
+                            Leer más →
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Artículo 2 -->
+                <article class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Interior moderno de galería" 
+                            class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300"
+                        >
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <p class="text-gray-700 text-lg leading-relaxed">
+                            ¿Qué tienen en común San Sebastián y Madrid? Villa Magdalena, la galería de Cy Schnabel, descendiente de cineastas y artistas
+                        </p>
+                        <button class="text-blue-600 hover:text-blue-800 font-medium transition-colors duration-200">
+                            Leer más →
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

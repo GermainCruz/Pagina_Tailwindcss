@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparación HTML Semántico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 p-8">
+
+    <div class="max-w-6xl mx-auto space-y-12">
+        
+        <h1 class="text-3xl font-bold text-center mb-8">Comparación: Estructura de HTML</h1>
+
+        <!-- Sección 1: Sin el div contenedor de imagen -->
+        <section>
+            <h2 class="text-2xl font-semibold mb-6 text-red-600">❌ Sin contenedor de imagen (overflow mal)</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <div class="space-y-4">
+                    <!-- ❌ Sin overflow-hidden - el zoom se sale -->
+                    <img 
+                        src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                        alt="Villa sin contenedor" 
+                        class="w-full h-60 object-cover rounded-lg shadow-lg hover:scale-105 transition-transform duration-300"
+                    >
+                    <div>
+                        <p class="text-gray-700">Sin contenedor: la imagen se sale al hacer hover ⚠️</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <img 
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                        alt="Interior sin contenedor" 
+                        class="w-full h-60 object-cover rounded-lg shadow-lg hover:scale-105 transition-transform duration-300"
+                    >
+                    <div>
+                        <p class="text-gray-700">Mismo problema aquí</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Con el div contenedor de imagen -->
+        <section>
+            <h2 class="text-2xl font-semibold mb-6 text-green-600">✅ Con contenedor de imagen (overflow correcto)</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <div class="space-y-4">
+                    <!-- ✅ Con overflow-hidden - el zoom se contiene -->
+                    <div class="overflow-hidden rounded-lg shadow-lg">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Villa con contenedor" 
+                            class="w-full h-60 object-cover hover:scale-105 transition-transform duration-300"
+                        >
+                    </div>
+                    <div>
+                        <p class="text-gray-700">Con contenedor: el zoom se mantiene dentro ✨</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="overflow-hidden rounded-lg shadow-lg">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                            alt="Interior con contenedor" 
+                            class="w-full h-60 object-cover hover:scale-105 transition-transform duration-300"
+                        >
+                    </div>
+                    <div>
+                        <p class="text-gray-700">Efecto controlado y profesional</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Comparación semántica -->
+        <section>
+            <h2 class="text-2xl font-semibold mb-6">Comparación Semántica</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Usando solo divs -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-lg font-semibold mb-4 text-red-600">❌ Solo con DIVs</h3>
+                    <div class="bg-gray-100 p-4 rounded text-sm font-mono">
+                        <code>
+&lt;div class="space-y-4"&gt;<br>
+&nbsp;&nbsp;&lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="..."&gt;<br>
+&nbsp;&nbsp;&lt;/div&gt;<br>
+&nbsp;&nbsp;&lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Texto...&lt;/p&gt;<br>
+&nbsp;&nbsp;&lt;/div&gt;<br>
+&lt;/div&gt;
+                        </code>
+                    </div>
+                    <ul class="mt-4 space-y-2 text-sm">
+                        <li>• No tiene significado semántico</li>
+                        <li>• SEO menos efectivo</li>
+                        <li>• Accesibilidad limitada</li>
+                        <li>• Difícil de entender para otros desarrolladores</li>
+                    </ul>
+                </div>
+
+                <!-- Usando article -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-lg font-semibold mb-4 text-green-600">✅ Con ARTICLE</h3>
+                    <div class="bg-gray-100 p-4 rounded text-sm font-mono">
+                        <code>
+&lt;article class="space-y-4"&gt;<br>
+&nbsp;&nbsp;&lt;div class="overflow-hidden..."&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="..."&gt;<br>
+&nbsp;&nbsp;&lt;/div&gt;<br>
+&nbsp;&nbsp;&lt;div&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Texto...&lt;/p&gt;<br>
+&nbsp;&nbsp;&lt;/div&gt;<br>
+&lt;/article&gt;
+                        </code>
+                    </div>
+                    <ul class="mt-4 space-y-2 text-sm">
+                        <li>• ✅ Semánticamente correcto</li>
+                        <li>• ✅ Mejor SEO</li>
+                        <li>• ✅ Accesible para lectores de pantalla</li>
+                        <li>• ✅ Código autodocumentado</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Etiquetas semánticas HTML5 -->
+        <section>
+            <h2 class="text-2xl font-semibold mb-6">Otras Etiquetas Semánticas Útiles</h2>
+            
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <div class="text-center">
+                        <div class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-semibold mb-2">
+                            &lt;article&gt;
+                        </div>
+                        <p class="text-sm text-gray-600">Contenido independiente (noticias, posts, productos)</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold mb-2">
+                            &lt;section&gt;
+                        </div>
+                        <p class="text-sm text-gray-600">Secciones temáticas de contenido</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-semibold mb-2">
+                            &lt;nav&gt;
+                        </div>
+                        <p class="text-sm text-gray-600">Navegación principal</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-semibold mb-2">
+                            &lt;header&gt;
+                        </div>
+                        <p class="text-sm text-gray-600">Encabezado de página o sección</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-semibold mb-2">
+                            &lt;footer&gt;
+                        </div>
+                        <p class="text-sm text-gray-600">Pie de página</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm font-semibold mb-2">
+                            &lt;main&gt;
+                        </div>
+                        <p class="text-sm text-gray-600">Contenido principal</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
